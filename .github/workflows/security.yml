@@ -41,7 +41,6 @@ jobs:
         run: |
           npm install --package-lock-only --ignore-scripts --legacy-peer-deps
           cd frontend && npm install --package-lock-only --ignore-scripts --legacy-peer-deps
-          cd ../demo/react2shell && npm install --package-lock-only --ignore-scripts
       - name: Run Trivy filesystem scan
         uses: aquasecurity/trivy-action@master
         with:
